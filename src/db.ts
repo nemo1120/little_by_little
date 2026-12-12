@@ -1,6 +1,6 @@
 import Dexie, { type Table } from 'dexie'
 
-export type GoalType = 'weekly_frequency' | 'scheduled_frequency' | 'daily_quantity' | 'weekly_quantity'
+export type GoalType = 'weekly_frequency' | 'scheduled_frequency' | 'daily_quantity' | 'weekly_quantity' | 'daily_check'
 export type Habit = {
   id: string; name: string; type: GoalType; target: number; unit: string; days: number[];
   durationTarget?: number; flexible: boolean; activities: string[]; color: string; archived?: boolean; updatedAt?: number;
